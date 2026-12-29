@@ -1,4 +1,5 @@
 # Superstore Sales Analysis Dashboard 📊
+![Superstore Sales Dashboard](dashboard.png)
 
 ## Project Overview
 
